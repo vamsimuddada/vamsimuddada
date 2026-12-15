@@ -50,6 +50,15 @@ Replaces static red-team playbooks with a live, adaptive attack engine — an LL
 
 ---
 
+**[ARGUS – Alert Response & Guardian Unified System](https://github.com/vamsimuddada/Argus)**
+
+Unifies 24/7 Linux host telemetry and SSH intrusion detection with a containerized Flask alert engine backed by Amazon S3, CloudWatch, and IAM instance profiles. Provisioned with Terraform and GitHub Actions CI/CD for end-to-end cloud incident lifecycle management.
+
+[![Live Console](https://img.shields.io/badge/Live_Console-0d1117?style=flat-square&logo=icloud&logoColor=white)](https://3.25.134.199.nip.io/)
+[![Source Code](https://img.shields.io/badge/Source_Code-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/vamsimuddada/Argus)
+
+---
+
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/vamsi-muddada-22aa622b9)
