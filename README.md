@@ -1,4 +1,4 @@
-[![Vamsi Muddada — SOC Analyst](portfolio-banner-notext.png)](https://vamsimuddada.github.io/)
+[![Vamsi Muddada — SOC Analyst](portfolio-banner.png)](https://vamsimuddada.github.io/)
 
 ### { About }
 
