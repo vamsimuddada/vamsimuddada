@@ -1,3 +1,5 @@
+[![Vamsi Muddada — SOC Analyst](portfolio-banner.png)](https://vamsimuddada.github.io/)
+
 <div align="center">
   <img src="assets/images/banner.png" alt="Vamsi Muddada" width="100%">
 </div>
